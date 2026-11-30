@@ -1,0 +1,22 @@
+Quest: GHMG108
+DisplayName:Messenger in Wolf's Clothing
+-- Message panels
+QRC:
+
+QuestorOffer:
+
+RefuseQuest:
+	
+AcceptQuest:
+
+QuestFail:
+
+QuestComplete:
+
+Message:
+
+QBN:
+
+//Resources
+//Variables
+//Tasks

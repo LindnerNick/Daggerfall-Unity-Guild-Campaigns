@@ -1,0 +1,22 @@
+Quest: GHMG102
+DisplayName:The Map
+-- Message panels
+QRC:
+
+QuestorOffer:
+
+RefuseQuest:
+	
+AcceptQuest:
+
+QuestFail:
+
+QuestComplete:
+
+Message:
+
+QBN:
+
+//Resources
+//Variables
+//Tasks

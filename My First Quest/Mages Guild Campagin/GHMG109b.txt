@@ -1,0 +1,22 @@
+Quest: GHMG109b
+DisplayName:A Dish Best Served Hot
+-- Message panels
+QRC:
+
+QuestorOffer:
+
+RefuseQuest:
+	
+AcceptQuest:
+
+QuestFail:
+
+QuestComplete:
+
+Message:
+
+QBN:
+
+//Resources
+//Variables
+//Tasks
