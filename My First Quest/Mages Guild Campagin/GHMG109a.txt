@@ -1,0 +1,22 @@
+Quest: GHMG109a
+DisplayName:In the Hold They Dug
+-- Message panels
+QRC:
+
+QuestorOffer:
+
+RefuseQuest:
+	
+AcceptQuest:
+
+QuestFail:
+
+QuestComplete:
+
+Message:
+
+QBN:
+
+//Resources
+//Variables
+//Tasks

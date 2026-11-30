@@ -1,0 +1,10 @@
+# Visual Studio workspace files
+.vs/
+
+# Build output
+bin/
+obj/
+
+# Temporary files
+*.user
+*.suo

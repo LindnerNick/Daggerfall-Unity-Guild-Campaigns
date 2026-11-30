@@ -1,0 +1,22 @@
+Quest: GHMG103
+DisplayName:The Key
+-- Message panels
+QRC:
+
+QuestorOffer:
+
+RefuseQuest:
+	
+AcceptQuest:
+
+QuestFail:
+
+QuestComplete:
+
+Message:
+
+QBN:
+
+//Resources
+//Variables
+//Tasks
