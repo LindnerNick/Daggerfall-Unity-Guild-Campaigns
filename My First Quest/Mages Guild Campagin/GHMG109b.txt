@@ -1,6 +1,10 @@
 Quest: GHMG109b
 DisplayName:A Dish Best Served Hot
 -- Message panels
+
+##taking the side of the necromancer the player enters the safety 
+bunker of the noble and eliminates them. The player takes the item to the mages guild.##
+
 QRC:
 
 QuestorOffer:

@@ -1,0 +1,26 @@
+Quest: GHMG110b
+DisplayName:Always Save Room for Dessert
+-- Message panels
+
+##player takes the item to the mages guild where 
+they state they do not want the trouble this item has cause. Giving it to you?##
+
+QRC:
+
+QuestorOffer:
+
+RefuseQuest:
+	
+AcceptQuest:
+
+QuestFail:
+
+QuestComplete:
+
+Message:
+
+QBN:
+
+//Resources
+//Variables
+//Tasks

@@ -1,6 +1,15 @@
 Quest: GHMG107
 DisplayName:Fool Me Twice
 -- Message panels
+
+##After returning to the Noble for the item, the player instead finds a letter,
+it seems like another party is interested in the item. With not much to go on,
+the player returns to the guild. The quest mage proposes the idea that maybe the
+necromancers had something to do with it. And the king of worms has only just arrived 
+in the iliac bay. Under a flag a truce the player goes to the king of worms and finds 
+that the item is indeed in the hands of necromancers, but a small insignificant sect that 
+he wishes to see crumble.##
+
 QRC:
 
 QuestorOffer:

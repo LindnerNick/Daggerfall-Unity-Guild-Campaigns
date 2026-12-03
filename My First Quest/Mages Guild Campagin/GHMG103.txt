@@ -1,6 +1,13 @@
 Quest: GHMG103
 DisplayName:The Key
 -- Message panels
+
+##  after some time the next time the player enters the guild the quest npc will be there. 
+They info the player that indeed this silly noble is looking to lay their hands on it. 
+After pouring over the book the guild has found that the place that holds the item is locked,
+and only the key will grant them entery. It is uncovered that the crypt of the nobles long lost
+releve may have know where the key is! Another dungeon crawl to recover the key and return it to the guild. ##
+
 QRC:
 
 QuestorOffer:

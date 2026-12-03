@@ -1,6 +1,12 @@
 Quest: GHMG104
 DisplayName:The Rediscovery
 -- Message panels
+
+##After the player returns the key to the guild the Noble shows up and requests 
+the player take the key and map and retrieve the item for them. They will pay handsomely in gold. 
+The player heads to dungeon and gets item, it is returned instead to the Noble who tasked the quest. 
+Much gold is given. ##
+
 QRC:
 
 QuestorOffer:

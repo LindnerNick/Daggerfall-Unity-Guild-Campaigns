@@ -1,6 +1,13 @@
 Quest: GHMG102
 DisplayName:The Map
 -- Message panels
+
+## After some time when the player meets a rep requriement, the same NPC will be at the guild.
+They tell the player that the noble is interested in the item the book speaks of and now
+they want to find it. The Guild knows local adventure that in years past made claim to have visited 
+the location before. The player must vist regional taverns to find the adventurer in a dungeon on
+their lastest adventure.##
+
 QRC:
 
 QuestorOffer:

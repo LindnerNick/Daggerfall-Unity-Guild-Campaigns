@@ -1,6 +1,11 @@
 Quest: GHMG101
 DisplayName: The Lost Tome
 -- Message panels
+
+## The player arrives at the mages guild to find a new NPC next to the Quest giver. 
+They seek a lowly member of the guild to find a book that is of interest to a local noble. 
+The book is very rare and it sends the player to a few shops before locating the book. ##
+
 QRC:
 
 QuestorOffer:

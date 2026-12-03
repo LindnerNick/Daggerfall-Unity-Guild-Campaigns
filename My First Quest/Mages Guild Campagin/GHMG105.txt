@@ -1,6 +1,13 @@
 Quest: GHMG105
 DisplayName:A theif in the Night
 -- Message panels
+
+## After a while the player will get a letter asking them to meet the mages quest giver at the guild. 
+They will then be given a letter for their eyes only; it’s the Noble. The item has been stolen,
+and it’s your job to find out how to get it back. Your only lead is a thief who lucky stayed at an inn,
+and let slip where they were going. Tracking them down leads the player not to the item but to another noble
+who stole the item.##
+
 QRC:
 
 QuestorOffer:

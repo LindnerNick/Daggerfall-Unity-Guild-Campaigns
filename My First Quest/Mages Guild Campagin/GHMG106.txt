@@ -1,6 +1,13 @@
 Quest: GHMG106
 DisplayName:A Noble Intent
 -- Message panels
+
+##Once the information is in hand the player takes this to the Noble quest giver.
+The player is tasked with taking gold to the other noble to convince them to give 
+the item back as it is a family heirloom. The Other Noble is only interested in pissing 
+the other guy off and isn’t interested in keeping the item.  They ask the player to return 
+the next day so they can have the item retrieved from their vaults##
+
 QRC:
 
 QuestorOffer:

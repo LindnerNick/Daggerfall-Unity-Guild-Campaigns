@@ -1,6 +1,16 @@
 Quest: GHMG108
 DisplayName:Messenger in Wolf's Clothing
 -- Message panels
+
+##With the information in hand the player leaves the
+Chambers of the King of Worms and returns to the guild hoping to 
+find out where these foes are holed up, upon entering the guild a 
+letter is given to you, someone from the necromancers wants to speak with you.
+When the player meets them they tell of how the leader of their band is a distant
+cousin of the quest Noble and only wants this item for themselves.
+But unfortunately you cannot leave alive as they intent to remove the
+noble and replace them. (Decision Point: player can help noble or help Necromancer?)##
+
 QRC:
 
 QuestorOffer:

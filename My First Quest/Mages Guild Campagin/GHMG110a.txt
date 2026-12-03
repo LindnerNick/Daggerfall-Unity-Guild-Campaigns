@@ -1,0 +1,25 @@
+Quest: GHMG110a
+DisplayName:Wealth a Plenty
+-- Message panels
+
+##player receives gold and the item with the noble saying that it is more trouble than it is worth?##
+
+QRC:
+
+QuestorOffer:
+
+RefuseQuest:
+	
+AcceptQuest:
+
+QuestFail:
+
+QuestComplete:
+
+Message:
+
+QBN:
+
+//Resources
+//Variables
+//Tasks

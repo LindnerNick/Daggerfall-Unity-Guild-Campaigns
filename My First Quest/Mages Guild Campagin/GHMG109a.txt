@@ -1,6 +1,11 @@
 Quest: GHMG109a
 DisplayName:In the Hold They Dug
 -- Message panels
+
+##Player enters the necromancers dungeon filled with power dangerous enemies. 
+At the end the lead necromancer that holds the item. 
+The player then takes the item to the Noble.##
+
 QRC:
 
 QuestorOffer:
